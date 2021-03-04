@@ -18,6 +18,6 @@ Welcome to the ck2-4 team wiki! 아래는 팀에서 관리하는 public reposito
 - [rook 설치 가이드](https://github.com/tmax-cloud/install-rookceph)
 - [velero 설치 가이드](https://github.com/tmax-cloud/install-velero)
 
-## Archived Respository
+## Archived Repository
 
 - [hypercloud-storage-installer](https://github.com/tmax-cloud/hypercloud-storage-installer)
